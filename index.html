@@ -57,13 +57,14 @@ a{color:inherit;text-decoration:none}
 }
 .ab-centro{position:relative;text-align:center;padding:24px;max-width:92vw}
 .ab-logo{
-  width:min(168px,42vw);margin:0 auto;
+  width:min(168px,42vw);margin:0 auto;border-radius:12px;
+  border:1px solid rgba(201,162,39,.55);
   opacity:0;transform:translateY(16px) scale(.94);
   filter:drop-shadow(0 0 34px rgba(201,162,39,.45));
 }
 .ab-nome{
   font-family:var(--serif);font-weight:600;color:var(--gold-pale);
-  font-size:clamp(26px,7.4vw,44px);letter-spacing:.24em;text-indent:.24em;
+  font-size:clamp(20px,6vw,44px);letter-spacing:.16em;text-indent:.16em;
   margin-top:26px;opacity:0;transform:translateY(12px);white-space:nowrap;
 }
 .ab-linha{
@@ -122,6 +123,13 @@ nav a:hover::after{width:100%}
 .btn.ghost{background:transparent;color:var(--gold-pale);border:1px solid var(--line);box-shadow:none}
 .btn.ghost:hover{border-color:var(--gold)}
 @media(max-width:860px){nav a:not(.btn){display:none}}
+@media(max-width:640px){
+  .marca{gap:9px}
+  .marca img{width:33px;height:31px}
+  .marca .m-nome{font-size:14.5px;letter-spacing:.09em}
+  .marca .m-cid{font-size:8px;letter-spacing:.26em}
+  nav .btn{padding:10px 14px;font-size:10.5px}
+}
 
 /* ---------- HERO ---------- */
 .hero{
